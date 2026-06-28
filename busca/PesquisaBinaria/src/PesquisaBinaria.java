@@ -25,7 +25,7 @@ public class PesquisaBinaria {
 
     public static void main(String[] args) {
         int[] lista = criarLista();
-        int item = 1340;
+        int item = 1689;
 
         int resultado = pesquisa(lista, item);
 
